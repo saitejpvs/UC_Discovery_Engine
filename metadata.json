@@ -1,0 +1,6 @@
+{
+  "name": "UC Growth Discovery Engine",
+  "description": "Internal Consumer Growth AI discovery workbench analyzing 90-day repeat booking rate (R90) friction points, silent churn triangulation, and offline leakage across Indian home services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
